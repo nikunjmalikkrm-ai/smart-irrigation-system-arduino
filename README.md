@@ -94,7 +94,7 @@ All four test cases in the logic table above were verified against the physical 
 
 ## Team
 
-Built by Nikunj Malik, Yashas R Kulkarni, Dhruv Pandey, and Alok Sharma — VLSI Design & Technology, Manipal Institute of Technology.
+Built by Nikunj Malik — VLSI Design & Technology, Manipal Institute of Technology.
 
 ## License
 
